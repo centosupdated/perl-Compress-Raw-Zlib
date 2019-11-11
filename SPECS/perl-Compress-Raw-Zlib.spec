@@ -1,6 +1,6 @@
 Name:           perl-Compress-Raw-Zlib
 Version:        2.074
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Low-level interface to the zlib compression library
 # Zlib.xs:  (GPL+ or Artistic) and zlib
 # Others:   GPL+ or Artistic
@@ -88,6 +88,9 @@ make test COMPRESS_ZLIB_RUN_MOST=1
 %{_mandir}/man3/Compress::Raw::Zlib.3*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 2.074-2
+- Rebuild with enable hardening (bug #1636329)
+
 * Mon Feb 20 2017 Jitka Plesnikova <jplesnik@redhat.com> - 2.074-1
 - 2.074 bump
 
